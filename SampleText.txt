@@ -1,0 +1,87 @@
+Here’s a complete, runnable HTML example that demonstrates the basic structure of a webpage with headings, paragraphs, links, images, and a table.
+Html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+    <style>
+        /* Simple styling for better presentation */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+        a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Heading -->
+    <h1>Welcome to My Webpage</h1>
+
+    <!-- Paragraph -->
+    <p>This is a simple HTML page example. HTML stands for <strong>HyperText Markup Language</strong> and is used to create web pages.</p>
+
+    <!-- Link -->
+    <p>Visit <a href="https://www.example.com" target="_blank">Example Website</a> for more info.</p>
+
+    <!-- Image -->
+    <img src="https://via.placeholder.com/300" alt="Sample Image" width="300">
+
+    <!-- Table -->
+    <h2>Sample Table</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>25</td>
+            <td>India</td>
+        </tr>
+        <tr>
+            <td>Bob</td>
+            <td>30</td>
+            <td>USA</td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
+Features in this HTML:
+
+Basic Structure: <!DOCTYPE html>, <html>, <head>, <body>
+Headings & Paragraphs: <h1>, <p>
+Links: <a href="...">
+Images: <img src="..." alt="...">
+Tables: <table>, <tr>, <th>, <td>
+CSS Styling: Inside <style> for better presentation
+
+
+If you want, I can also give you an HTML + CSS + JavaScript example so the page becomes interactive.
+Do you want me to prepare that next?
